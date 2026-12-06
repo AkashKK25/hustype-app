@@ -69,19 +69,33 @@ jobs:
       - name: Run unit tests
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon testFullDebugUnitTest
+          set -o pipefail
+          ./gradlew --no-daemon --console=plain testFullDebugUnitTest 2>&1 | tee gradle-unit.log
+
+      - name: Show compiler errors (if any)
+        if: failure()
+        run: |
+          {
+            echo '### Errors found in the log'
+            echo '```'
+            grep -E '^(e|error): |FAILED|What went wrong' -A2 gradle-unit.log | head -80 || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Keep the test report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: unit-test-report
-          path: app/build/reports/tests/testFullDebugUnitTest
+          path: |
+            app/build/reports/tests/testFullDebugUnitTest
+            gradle-unit.log
           if-no-files-found: ignore
 
+  # The APK build does not wait for the unit tests: a failing test must never keep you from getting the app.
+  # (The tests still run in parallel and show up as a red check.)
   build:
     name: Build APKs
-    needs: unit-tests
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -181,7 +195,6 @@ jobs:
   # Checks that the instrumentation tests still compile. A failure here does not stop the APKs.
   compile-instrumentation-tests:
     name: Compile instrumentation tests
-    needs: unit-tests
     runs-on: ubuntu-latest
     continue-on-error: true
     timeout-minutes: 30
@@ -207,7 +220,6 @@ jobs:
   emulator-tests:
     name: Instrumentation tests on an emulator
     if: github.event_name == 'workflow_dispatch' && github.event.inputs.run_emulator_tests == 'true'
-    needs: unit-tests
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
