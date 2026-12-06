@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="24dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="8dp">
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progress"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:max="100" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_skip"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/action_skip" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- 1: welcome -->
+        <LinearLayout
+            android:id="@+id/step_welcome"
+            style="@style/OnboardingStep">
+
+            <ImageView
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:importantForAccessibility="no"
+                android:src="@mipmap/ic_launcher" />
+
+            <TextView
+                style="@style/OnboardingTitle"
+                android:text="@string/onb_welcome_title" />
+
+            <TextView
+                style="@style/OnboardingText"
+                android:text="@string/onb_welcome_text" />
+        </LinearLayout>
+
+        <!-- 2: microphone -->
+        <LinearLayout
+            android:id="@+id/step_mic"
+            style="@style/OnboardingStep"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/OnboardingTitle"
+                android:text="@string/onb_mic_title" />
+
+            <TextView
+                style="@style/OnboardingText"
+                android:text="@string/onb_mic_text" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_mic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/onb_allow_mic" />
+
+            <TextView
+                android:id="@+id/mic_status"
+                style="@style/OnboardingStatus" />
+        </LinearLayout>
+
+        <!-- 3: model (the models list is placed here) -->
+        <LinearLayout
+            android:id="@+id/step_model"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/OnboardingTitle"
+                android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp"
+                android:text="@string/onb_model_title" />
+
+            <TextView
+                style="@style/OnboardingText"
+                android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp"
+                android:layout_marginBottom="8dp"
+                android:text="@string/onb_model_text" />
+
+            <FrameLayout
+                android:id="@+id/model_container"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <!-- 4: enable -->
+        <LinearLayout
+            android:id="@+id/step_enable"
+            style="@style/OnboardingStep"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/OnboardingTitle"
+                android:text="@string/onb_enable_title" />
+
+            <TextView
+                style="@style/OnboardingText"
+                android:text="@string/onb_enable_text" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_enable"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/onb_open_keyboards" />
+
+            <TextView
+                android:id="@+id/enable_status"
+                style="@style/OnboardingStatus" />
+        </LinearLayout>
+
+        <!-- 5: choose + try -->
+        <LinearLayout
+            android:id="@+id/step_select"
+            style="@style/OnboardingStep"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/OnboardingTitle"
+                android:text="@string/onb_select_title" />
+
+            <TextView
+                style="@style/OnboardingText"
+                android:text="@string/onb_select_text" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_select"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/onb_choose_keyboard" />
+
+            <TextView
+                android:id="@+id/active_status"
+                style="@style/OnboardingStatus" />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="top"
+                android:hint="@string/onb_test_hint"
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine|textCapSentences"
+                android:minHeight="96dp" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_back"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/action_back" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_next"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/action_next" />
+    </LinearLayout>
+</LinearLayout>

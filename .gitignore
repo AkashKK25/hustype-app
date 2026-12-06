@@ -1,0 +1,21 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# The sherpa-onnx AAR is downloaded by CI (or by you, see app/libs/README.txt)
+app/libs/*.aar
+
+# Real release keystores must never be committed (the shared test key in signing/ is the only exception)
+*.jks
+*.keystore
+!signing/hushtype-debug.keystore

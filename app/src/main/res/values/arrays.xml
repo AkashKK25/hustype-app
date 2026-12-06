@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="theme_entries">
+        <item>Follow the phone</item>
+        <item>Light</item>
+        <item>Dark</item>
+        <item>Match wallpaper colors (Android 12+)</item>
+    </string-array>
+    <string-array name="theme_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+        <item>dynamic</item>
+    </string-array>
+
+    <string-array name="haptic_entries">
+        <item>Light</item>
+        <item>Medium</item>
+        <item>Strong</item>
+    </string-array>
+    <string-array name="haptic_values">
+        <item>light</item>
+        <item>medium</item>
+        <item>strong</item>
+    </string-array>
+
+    <string-array name="text_display_entries">
+        <item>While I speak (streaming models)</item>
+        <item>After each phrase</item>
+    </string-array>
+    <string-array name="text_display_values">
+        <item>live</item>
+        <item>phrase</item>
+    </string-array>
+
+    <string-array name="auto_stop_entries">
+        <item>5 seconds</item>
+        <item>10 seconds</item>
+        <item>20 seconds</item>
+        <item>30 seconds</item>
+        <item>1 minute</item>
+    </string-array>
+    <string-array name="auto_stop_values">
+        <item>5</item>
+        <item>10</item>
+        <item>20</item>
+        <item>30</item>
+        <item>60</item>
+    </string-array>
+
+    <string-array name="pause_entries">
+        <item>Short (0.4 s)</item>
+        <item>Normal (0.6 s)</item>
+        <item>Long (0.8 s)</item>
+        <item>Longer (1 s)</item>
+        <item>Longest (1.5 s)</item>
+    </string-array>
+    <string-array name="pause_values">
+        <item>400</item>
+        <item>600</item>
+        <item>800</item>
+        <item>1000</item>
+        <item>1500</item>
+    </string-array>
+
+    <string-array name="idle_unload_entries">
+        <item>Right after dictation</item>
+        <item>1 minute</item>
+        <item>5 minutes</item>
+        <item>15 minutes</item>
+        <item>1 hour</item>
+    </string-array>
+    <string-array name="idle_unload_values">
+        <item>0</item>
+        <item>1</item>
+        <item>5</item>
+        <item>15</item>
+        <item>60</item>
+    </string-array>
+
+    <string-array name="language_entries">
+        <item>Detect automatically</item>
+        <item>English</item>
+        <item>Spanish</item>
+        <item>French</item>
+        <item>German</item>
+        <item>Italian</item>
+        <item>Portuguese</item>
+        <item>Dutch</item>
+        <item>Polish</item>
+        <item>Russian</item>
+        <item>Ukrainian</item>
+        <item>Turkish</item>
+        <item>Arabic</item>
+        <item>Hindi</item>
+        <item>Japanese</item>
+        <item>Korean</item>
+        <item>Chinese</item>
+        <item>Indonesian</item>
+        <item>Vietnamese</item>
+        <item>Swedish</item>
+    </string-array>
+    <string-array name="language_values">
+        <item>auto</item>
+        <item>en</item>
+        <item>es</item>
+        <item>fr</item>
+        <item>de</item>
+        <item>it</item>
+        <item>pt</item>
+        <item>nl</item>
+        <item>pl</item>
+        <item>ru</item>
+        <item>uk</item>
+        <item>tr</item>
+        <item>ar</item>
+        <item>hi</item>
+        <item>ja</item>
+        <item>ko</item>
+        <item>zh</item>
+        <item>id</item>
+        <item>vi</item>
+        <item>sv</item>
+    </string-array>
+</resources>

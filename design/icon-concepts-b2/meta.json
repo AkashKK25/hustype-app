@@ -1,0 +1,22 @@
+{
+ "b2-1-minimal": {
+  "title": "B2-1 \u00b7 Minimal H",
+  "note": "Four elements: tall bar, two lower bars, then the cursor. Reads as an H at a glance.",
+  "bg": "#101A33"
+ },
+ "b2-1-exponential": {
+  "title": "B2-1 exponential (chosen)",
+  "note": "Minimal H with bar heights halving each step (46, 23, 11.5), then the cursor.",
+  "bg": "#101A33"
+ },
+ "b2-2-wave": {
+  "title": "B2-2 \u00b7 Smooth fall",
+  "note": "Six elements: bars fall smoothly from high to low, then the cursor. More like a sound wave.",
+  "bg": "#101A33"
+ },
+ "b2-3-mono": {
+  "title": "B2-3 \u00b7 One color",
+  "note": "Same shape as B2-1 but a single white color with a teal cursor. The most sleek and logo-like.",
+  "bg": "#101A33"
+ }
+}

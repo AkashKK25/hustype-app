@@ -1,0 +1,22 @@
+{
+ "a-keycap-mic": {
+  "title": "A \u00b7 Keycap mic",
+  "note": "A keyboard key with a microphone on it. Friendly, obviously a keyboard.",
+  "bg": "#4F5BD5"
+ },
+ "b-wave-caret": {
+  "title": "B \u00b7 Voice becomes text",
+  "note": "Sound bars turning into a typing cursor. Calm, modern, says what the app does.",
+  "bg": "#101A33"
+ },
+ "c-mic-keys": {
+  "title": "C \u00b7 Mic over keys",
+  "note": "A microphone standing on a row of keys. Dark and bold, stands out on light wallpapers.",
+  "bg": "#23242B"
+ },
+ "d-h-wave": {
+  "title": "D \u00b7 H with a wave",
+  "note": "The H of Hushtype with a sound wave as its crossbar. A logo-style monogram.",
+  "bg": "#3B2F8F"
+ }
+}

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/pref_cat_dictation">
+
+        <ListPreference
+            app:defaultValue="live"
+            app:entries="@array/text_display_entries"
+            app:entryValues="@array/text_display_values"
+            app:iconSpaceReserved="false"
+            app:key="text_display"
+            app:title="@string/pref_text_display"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:iconSpaceReserved="false"
+            app:key="auto_capitalize"
+            app:summary="@string/pref_auto_capitalize_summary"
+            app:title="@string/pref_auto_capitalize" />
+
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:iconSpaceReserved="false"
+            app:key="voice_commands"
+            app:summary="@string/pref_voice_commands_summary"
+            app:title="@string/pref_voice_commands" />
+
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:iconSpaceReserved="false"
+            app:key="auto_stop"
+            app:summary="@string/pref_auto_stop_summary"
+            app:title="@string/pref_auto_stop" />
+
+        <ListPreference
+            app:defaultValue="10"
+            app:dependency="auto_stop"
+            app:entries="@array/auto_stop_entries"
+            app:entryValues="@array/auto_stop_values"
+            app:iconSpaceReserved="false"
+            app:key="auto_stop_seconds"
+            app:title="@string/pref_auto_stop_seconds"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            app:defaultValue="600"
+            app:entries="@array/pause_entries"
+            app:entryValues="@array/pause_values"
+            app:iconSpaceReserved="false"
+            app:key="pause_ms"
+            app:summary="@string/pref_pause_summary"
+            app:title="@string/pref_pause" />
+
+        <ListPreference
+            app:defaultValue="auto"
+            app:entries="@array/language_entries"
+            app:entryValues="@array/language_values"
+            app:iconSpaceReserved="false"
+            app:key="language"
+            app:summary="@string/pref_language_summary"
+            app:title="@string/pref_language" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/pref_cat_keyboard">
+
+        <ListPreference
+            app:defaultValue="system"
+            app:entries="@array/theme_entries"
+            app:entryValues="@array/theme_values"
+            app:iconSpaceReserved="false"
+            app:key="theme"
+            app:title="@string/pref_theme"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            app:defaultValue="false"
+            app:iconSpaceReserved="false"
+            app:key="haptics"
+            app:title="@string/pref_haptics" />
+
+        <ListPreference
+            app:defaultValue="medium"
+            app:dependency="haptics"
+            app:entries="@array/haptic_entries"
+            app:entryValues="@array/haptic_values"
+            app:iconSpaceReserved="false"
+            app:key="haptic_strength"
+            app:title="@string/pref_haptic_strength"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/pref_cat_memory">
+
+        <ListPreference
+            app:defaultValue="5"
+            app:entries="@array/idle_unload_entries"
+            app:entryValues="@array/idle_unload_values"
+            app:iconSpaceReserved="false"
+            app:key="idle_unload_min"
+            app:summary="@string/pref_idle_unload_summary"
+            app:title="@string/pref_idle_unload" />
+
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:iconSpaceReserved="false"
+            app:key="wifi_only"
+            app:title="@string/pref_wifi_only" />
+
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:iconSpaceReserved="false"
+            app:key="verify_checksums"
+            app:summary="@string/pref_verify_summary"
+            app:title="@string/pref_verify" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/pref_cat_about">
+
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="rerun_setup"
+            app:title="@string/pref_rerun_setup" />
+
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="diagnostics"
+            app:summary="@string/pref_diagnostics_summary"
+            app:title="@string/pref_diagnostics" />
+
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="licenses"
+            app:title="@string/pref_licenses" />
+
+        <Preference
+            app:iconSpaceReserved="false"
+            app:key="about"
+            app:selectable="false"
+            app:title="@string/pref_about" />
+    </PreferenceCategory>
+</PreferenceScreen>
